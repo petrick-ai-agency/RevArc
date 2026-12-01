@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://petrick-ai-agency.github.io/sitemap-index.xml
